@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@mikro-orm/core": "7.2.13",
-    "@mikro-orm/postgresql": "7.2.12",
+    "@mikro-orm/postgresql": "7.2.13",
     "testcontainers": "^12.2.2"
   }
 }
