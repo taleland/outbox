@@ -66,8 +66,8 @@ importers:
         specifier: 7.2.15
         version: 7.2.15
       '@mikro-orm/postgresql':
-        specifier: 7.2.14
-        version: 7.2.14(@mikro-orm/core@7.2.15)
+        specifier: 7.2.15
+        version: 7.2.15(@mikro-orm/core@7.2.15)
       testcontainers:
         specifier: ^12.2.3
         version: 12.2.3(bare-buffer@3.7.4)
@@ -251,17 +251,17 @@ packages:
       dataloader:
         optional: true
 
-  '@mikro-orm/postgresql@7.2.14':
-    resolution: {integrity: sha512-8CspgMS3VBJyzwesnux2Mn1dxY+ANgvGhroP2EIktAnd4jFuG2QX6JiFD87PQFXBiJN7hdnXCda+itB+V9q3oQ==}
+  '@mikro-orm/postgresql@7.2.15':
+    resolution: {integrity: sha512-e//ND/4wVIWG9Pj/VTvHAyrRP3lPJ6hRXfhhi6LgYVdkDmwt787NSZS51bgAGpzK4PORbuWq/WgZrciIgqgBcg==}
     engines: {node: '>= 22.17.0'}
     peerDependencies:
-      '@mikro-orm/core': 7.2.14
+      '@mikro-orm/core': 7.2.15
 
-  '@mikro-orm/sql@7.2.14':
-    resolution: {integrity: sha512-1INnh4CsaJkcw2D8w+H0+fCHkgjjodQXiFa41y5SQ8mEdwabhTGIwS+AkF3CfggFDcnrRSEh+mCNuzxnz968Ng==}
+  '@mikro-orm/sql@7.2.15':
+    resolution: {integrity: sha512-iGlM/LMfFgg+UijZNmdM4z38X2kLea7EpxxLZdcSVvgrkGFBNw8srtIpnzTUxJ41/M4/lEma3aMZiZMgPGkYCQ==}
     engines: {node: '>= 22.17.0'}
     peerDependencies:
-      '@mikro-orm/core': 7.2.14
+      '@mikro-orm/core': 7.2.15
 
   '@nestjs/common@12.7.0':
     resolution: {integrity: sha512-V7EzM69SjClol6kPrnq/u3RlDQoq6aQUN4iWIuqoZQ/CxX9LRrGLyQYPDHCleI2Jts8f2/T7Wph1cU3FQ3/dnQ==}
@@ -2670,10 +2670,10 @@ snapshots:
 
   '@mikro-orm/core@7.2.15': {}
 
-  '@mikro-orm/postgresql@7.2.14(@mikro-orm/core@7.2.15)':
+  '@mikro-orm/postgresql@7.2.15(@mikro-orm/core@7.2.15)':
     dependencies:
       '@mikro-orm/core': 7.2.15
-      '@mikro-orm/sql': 7.2.14(@mikro-orm/core@7.2.15)
+      '@mikro-orm/sql': 7.2.15(@mikro-orm/core@7.2.15)
       kysely: 0.29.9
       pg: 8.23.1
       pg-connection-string: 2.14.1
@@ -2684,7 +2684,7 @@ snapshots:
     transitivePeerDependencies:
       - pg-native
 
-  '@mikro-orm/sql@7.2.14(@mikro-orm/core@7.2.15)':
+  '@mikro-orm/sql@7.2.15(@mikro-orm/core@7.2.15)':
     dependencies:
       '@mikro-orm/core': 7.2.15
       kysely: 0.29.9
