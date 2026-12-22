@@ -66,8 +66,8 @@ importers:
         specifier: 7.2.16
         version: 7.2.16
       '@mikro-orm/postgresql':
-        specifier: 7.2.15
-        version: 7.2.15(@mikro-orm/core@7.2.16)
+        specifier: 7.2.16
+        version: 7.2.16(@mikro-orm/core@7.2.16)
       testcontainers:
         specifier: ^12.2.3
         version: 12.2.3(bare-buffer@3.7.4)
@@ -251,17 +251,17 @@ packages:
       dataloader:
         optional: true
 
-  '@mikro-orm/postgresql@7.2.15':
-    resolution: {integrity: sha512-e//ND/4wVIWG9Pj/VTvHAyrRP3lPJ6hRXfhhi6LgYVdkDmwt787NSZS51bgAGpzK4PORbuWq/WgZrciIgqgBcg==}
+  '@mikro-orm/postgresql@7.2.16':
+    resolution: {integrity: sha512-ank46jN5TD2FvFHBbQs0ThHV9KBKAxldp3qvMYq4fxzuM5unzaNY9RX7lBzj/1XEHU3riq+IBymLA7+/z9HAeA==}
     engines: {node: '>= 22.17.0'}
     peerDependencies:
-      '@mikro-orm/core': 7.2.15
+      '@mikro-orm/core': 7.2.16
 
-  '@mikro-orm/sql@7.2.15':
-    resolution: {integrity: sha512-iGlM/LMfFgg+UijZNmdM4z38X2kLea7EpxxLZdcSVvgrkGFBNw8srtIpnzTUxJ41/M4/lEma3aMZiZMgPGkYCQ==}
+  '@mikro-orm/sql@7.2.16':
+    resolution: {integrity: sha512-GNPt2/3GESMbQcq87Ad7rDTGtbsG8voRNYflbk4gv/EFJtXDCt7xIf6QPgLv7bedmG50T8GInNRb5zlDoUdKCw==}
     engines: {node: '>= 22.17.0'}
     peerDependencies:
-      '@mikro-orm/core': 7.2.15
+      '@mikro-orm/core': 7.2.16
 
   '@nestjs/common@12.7.3':
     resolution: {integrity: sha512-tCrm80KNTHXK06E9pbxdv3kK92+7JINoNvhWZKuxlo4aNeEARnWJGe2YjOdqvq8Ucq0h3PtaxZJX8wc9544Oqw==}
@@ -1456,8 +1456,8 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  kysely@0.29.9:
-    resolution: {integrity: sha512-K48ErswC3MlIcBqR0pYIIEl+n9rIgwxgzaM1FxKHMXn7egxr1NHj7bCeF98mXl9A3/QoL5I7mo5S/mLXgeDgGA==}
+  kysely@0.29.10:
+    resolution: {integrity: sha512-iA90P/U8gpUd2LNn3rm4Y+aZnOdBkN+AWzHHgBPe8tVNC3BtOvmMY1uYngwFSK/bZ71a9b6EXY8hoEwAt2rgNA==}
     engines: {node: '>=22.0.0'}
 
   levn@0.4.1:
@@ -2676,11 +2676,11 @@ snapshots:
 
   '@mikro-orm/core@7.2.16': {}
 
-  '@mikro-orm/postgresql@7.2.15(@mikro-orm/core@7.2.16)':
+  '@mikro-orm/postgresql@7.2.16(@mikro-orm/core@7.2.16)':
     dependencies:
       '@mikro-orm/core': 7.2.16
-      '@mikro-orm/sql': 7.2.15(@mikro-orm/core@7.2.16)
-      kysely: 0.29.9
+      '@mikro-orm/sql': 7.2.16(@mikro-orm/core@7.2.16)
+      kysely: 0.29.10
       pg: 8.23.1
       pg-connection-string: 2.14.1
       pg-cursor: 2.22.1(pg@8.23.1)
@@ -2690,10 +2690,10 @@ snapshots:
     transitivePeerDependencies:
       - pg-native
 
-  '@mikro-orm/sql@7.2.15(@mikro-orm/core@7.2.16)':
+  '@mikro-orm/sql@7.2.16(@mikro-orm/core@7.2.16)':
     dependencies:
       '@mikro-orm/core': 7.2.16
-      kysely: 0.29.9
+      kysely: 0.29.10
 
   '@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
@@ -4023,7 +4023,7 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  kysely@0.29.9: {}
+  kysely@0.29.10: {}
 
   levn@0.4.1:
     dependencies:
