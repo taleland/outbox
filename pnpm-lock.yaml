@@ -104,8 +104,8 @@ importers:
         version: link:../core
     devDependencies:
       '@node-ts/bus-core':
-        specifier: 1.3.3
-        version: 1.3.3
+        specifier: 2.0.0
+        version: 2.0.0
 
 packages:
 
@@ -310,11 +310,13 @@ packages:
       '@nestjs/platform-express':
         optional: true
 
-  '@node-ts/bus-core@1.3.3':
-    resolution: {integrity: sha512-QpWai8VQT6WDV/OuCgVmz4ZIlZQFI3NUFUxO2qeWss3PVrRYxAyf64mp5gblOfVcSc/pHSP5Cmgy+p7A69Ftzw==}
+  '@node-ts/bus-core@2.0.0':
+    resolution: {integrity: sha512-2pynGc9AgcqG2kbuYpXFQCsmwk1K/0HB6MEmWTmdRLbRh1Xvl8o8oOk/YNhdrTFTSnV+MhRYtoAfB+Nj6XxOVQ==}
+    engines: {node: '>=24'}
 
-  '@node-ts/bus-messages@1.1.2':
-    resolution: {integrity: sha512-s/aTwD2/I89SJYYHWsCo0suSgDxutxI1sflRTxQPsPI7ykaFLZPK/8vYaok96rdAwlaBJdigN0Owu0OawyMTHw==}
+  '@node-ts/bus-messages@2.0.0':
+    resolution: {integrity: sha512-Q+YyA7IUR/FWlEpvNDr/iucRYVH/ZM1armLjb3dlBvkbCFOWOaEGejnZESG8ETjhIpTBQIz0fIL1RQd0WTrlVQ==}
+    engines: {node: '>=24'}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -614,10 +616,6 @@ packages:
 
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
-
-  alscontext@0.0.3:
-    resolution: {integrity: sha512-7MqsMB7f0AkNJf9UbCfbPL+5t2J0nMSKdSFUuo3MEWFhG5WOOEqqg5J1nuNlNlLj1u189PgQwMSrr515ffQxcg==}
-    engines: {node: '>=8.12.0'}
 
   ansi-escapes@7.3.0:
     resolution: {integrity: sha512-BvU8nYgGQBxcmMuEeUEmNTvrMVjJNSH7RgW24vXexN4Ven6qCvy4TntnvlnwnMLTVlcRQQdbRY8NKnaIoeWDNg==}
@@ -2000,9 +1998,6 @@ packages:
     resolution: {integrity: sha512-9u/sniCrY3D5WdsERHzHE4G2YCXqoG5FTHUiCC4SIbr6XcLZBY05ya9EKjYek9O5xOAwjGq+1JdGBAS7Q9ScoA==}
     engines: {node: '>= 6'}
 
-  reflect-metadata@0.1.14:
-    resolution: {integrity: sha512-ZhYeb6nRaXCfhnndflDK8qI6ZQ/YcWZCISRAWICW9XYqMUwjZM9Z0DveWX/ABN01oxSHwVxKQmxeYZSsm0jh5A==}
-
   reflect-metadata@0.2.2:
     resolution: {integrity: sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==}
 
@@ -2081,10 +2076,6 @@ packages:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
-
-  serialize-error@8.1.0:
-    resolution: {integrity: sha512-3NnuWfM6vBYoy5gZFvHiYsVbafvI9vZv/+jlIigFn4oP4zjNPK3LhcY0xSCgeb1a5L8jO71Mit9LlNoi2UfDDQ==}
-    engines: {node: '>=10'}
 
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
@@ -2210,10 +2201,6 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  supports-color@9.4.0:
-    resolution: {integrity: sha512-VL+lNrEoIXww1coLPOmiEmK/0sGigko5COxI09KzHc2VJXJsQ37UaQ+8quuxjDeA7+KnLGTWRyOXSLLR2Wb4jw==}
-    engines: {node: '>=12'}
-
   supports-hyperlinks@3.2.0:
     resolution: {integrity: sha512-zFObLMyZeEwzAoKCyu1B91U79K2t7ApXuQfo8OuxwXLDgcKxuwM+YvcbIhm6QWqz7mHUH1TVytR1PwVVjEuMig==}
     engines: {node: '>=14.18'}
@@ -2333,10 +2320,6 @@ packages:
     resolution: {integrity: sha512-eaBzG6MxNzEn9kiwvtre90cXaNLkmadMWa1zQMs3XORCXNbsH/OewwbxC5ia9dCxIxnTAsSxXJaa/p5y8DlvJg==}
     engines: {node: '>=10'}
 
-  type-fest@0.20.2:
-    resolution: {integrity: sha512-Ne+eE4r0/iWnpAxD852z3A+N0Bt5RN//NjJwRd2VFHEmrywxf5vsZlh4R6lixl6B+wz/8d+maTSAkN1FIkI3LQ==}
-    engines: {node: '>=10'}
-
   type-fest@0.6.0:
     resolution: {integrity: sha512-q+MB8nYR1KDLrgr4G5yemftpMC7/QLqVndBmEEdqzmNj5dcFOO4Oo8qlwZE3ULT3+Zim1F8Kq4cBnikNhlCMlg==}
     engines: {node: '>=8'}
@@ -2427,11 +2410,6 @@ packages:
 
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
-
-  uuid@8.3.2:
-    resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
-    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
-    hasBin: true
 
   validate-npm-package-license@3.0.4:
     resolution: {integrity: sha512-DpKm2Ui/xN7/HQKCtpZxoRWBhZ9Z0kqtygG8XCgNQ8ZlDnxuQmWhj566j8fN4Cu3/JmbhsDo7fcAJq4s9h27Ew==}
@@ -2574,7 +2552,7 @@ snapshots:
   '@eslint/config-array@0.23.7':
     dependencies:
       '@eslint/object-schema': 3.0.5
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       minimatch: 11.0.12
     transitivePeerDependencies:
       - supports-color
@@ -2645,7 +2623,7 @@ snapshots:
 
   '@kwsites/file-exists@1.1.1':
     dependencies:
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -2708,19 +2686,13 @@ snapshots:
       '@nestjs/core': 12.7.6(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       tslib: 2.9.1
 
-  '@node-ts/bus-core@1.3.3':
+  '@node-ts/bus-core@2.0.0':
     dependencies:
-      '@node-ts/bus-messages': 1.1.2
-      alscontext: 0.0.3
-      debug: 4.4.3(supports-color@9.4.0)
-      reflect-metadata: 0.1.14
-      serialize-error: 8.1.0
-      supports-color: 9.4.0
+      '@node-ts/bus-messages': 2.0.0
       throat: 6.0.2
-      tslib: 2.8.1
-      uuid: 8.3.2
+      tslib: 2.9.1
 
-  '@node-ts/bus-messages@1.1.2':
+  '@node-ts/bus-messages@2.0.0':
     dependencies:
       tslib: 2.9.1
 
@@ -2850,7 +2822,7 @@ snapshots:
       conventional-changelog-conventionalcommits: 10.4.3
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.5
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       import-from-esm: 2.0.0
       lodash-es: 4.18.1
       micromatch: 4.0.8
@@ -2863,7 +2835,7 @@ snapshots:
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
       cosmiconfig: 10.0.1
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       env-ci: 11.2.0
       execa: 10.2.1
       figures: 6.1.0
@@ -2890,7 +2862,7 @@ snapshots:
       '@semantic-release/core': 1.0.0
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       dir-glob: 3.0.1
       execa: 10.2.1
       lodash-es: 4.18.1
@@ -2908,7 +2880,7 @@ snapshots:
       '@semantic-release/core': 1.0.0
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       dir-glob: 3.0.1
       http-proxy-agent: 9.1.0
       https-proxy-agent: 9.1.0
@@ -2950,7 +2922,7 @@ snapshots:
       conventional-changelog-writer: 9.3.0
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.5
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       import-from-esm: 2.0.0
       lodash-es: 4.18.1
       read-package-up: 12.0.0
@@ -2979,7 +2951,7 @@ snapshots:
 
   '@tokenizer/inflate@0.6.1':
     dependencies:
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       strtok3: 10.11.0
       token-types: 6.2.2
     transitivePeerDependencies:
@@ -3041,7 +3013,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/typescript-estree': 8.74.0(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.74.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       eslint: 10.17.0
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -3052,7 +3024,7 @@ snapshots:
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
       '@typescript-eslint/types': 8.74.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -3071,7 +3043,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/typescript-estree': 8.74.0(typescript@6.0.3)
       '@typescript-eslint/utils': 8.74.0(eslint@10.17.0)(typescript@6.0.3)
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       eslint: 10.17.0
       ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
@@ -3087,7 +3059,7 @@ snapshots:
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       minimatch: 11.0.12
       semver: 7.8.6
       tinyglobby: 0.2.17
@@ -3137,8 +3109,6 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
-
-  alscontext@0.0.3: {}
 
   ansi-escapes@7.3.0:
     dependencies:
@@ -3395,11 +3365,9 @@ snapshots:
     dependencies:
       type-fest: 1.4.0
 
-  debug@4.4.3(supports-color@9.4.0):
+  debug@4.4.3:
     dependencies:
       ms: 2.1.3
-    optionalDependencies:
-      supports-color: 9.4.0
 
   deep-extend@0.6.0: {}
 
@@ -3426,7 +3394,7 @@ snapshots:
 
   docker-modem@5.0.7:
     dependencies:
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       readable-stream: 3.6.2
       split-ca: 1.0.1
       ssh2: 1.17.0
@@ -3543,7 +3511,7 @@ snapshots:
       '@types/estree': 1.0.11
       ajv: 6.15.0
       cross-spawn: 7.1.2
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
@@ -3832,7 +3800,7 @@ snapshots:
   http-proxy-agent@9.1.0:
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -3841,7 +3809,7 @@ snapshots:
   https-proxy-agent@9.1.0:
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -3861,7 +3829,7 @@ snapshots:
 
   import-from-esm@2.0.0:
     dependencies:
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       import-meta-resolve: 4.2.0
     transitivePeerDependencies:
       - supports-color
@@ -4430,8 +4398,6 @@ snapshots:
       string_decoder: 1.4.0
       util-deprecate: 1.0.2
 
-  reflect-metadata@0.1.14: {}
-
   reflect-metadata@0.2.2: {}
 
   registry-auth-token@5.1.1:
@@ -4475,7 +4441,7 @@ snapshots:
 
   semantic-release-monorepo@8.0.2(semantic-release@26.0.3):
     dependencies:
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       execa: 5.1.1
       file-url: 3.0.0
       fs-extra: 10.1.0
@@ -4503,7 +4469,7 @@ snapshots:
       '@semantic-release/github': 13.0.2(@semantic-release/core@1.0.0)
       '@semantic-release/npm': 14.0.1(@semantic-release/core@1.0.0)
       '@semantic-release/release-notes-generator': 15.0.1(@semantic-release/core@1.0.0)
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       execa: 10.2.1
       find-versions: 6.0.0
       lodash-es: 4.18.1
@@ -4520,10 +4486,6 @@ snapshots:
   semver@5.7.3: {}
 
   semver@7.8.6: {}
-
-  serialize-error@8.1.0:
-    dependencies:
-      type-fest: 0.20.2
 
   shebang-command@2.0.0:
     dependencies:
@@ -4654,8 +4616,6 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  supports-color@9.4.0: {}
-
   supports-hyperlinks@3.2.0:
     dependencies:
       has-flag: 4.0.0
@@ -4737,7 +4697,7 @@ snapshots:
       '@types/dockerode': 4.0.2
       async-lock: 1.5.0
       byline: 5.0.0
-      debug: 4.4.3(supports-color@9.4.0)
+      debug: 4.4.3
       docker-compose: 1.5.0
       dockerode: 5.0.1
       get-port: 5.1.1
@@ -4816,8 +4776,6 @@ snapshots:
 
   type-fest@0.16.0: {}
 
-  type-fest@0.20.2: {}
-
   type-fest@0.6.0: {}
 
   type-fest@1.4.0: {}
@@ -4883,8 +4841,6 @@ snapshots:
   url-join@5.2.0: {}
 
   util-deprecate@1.0.2: {}
-
-  uuid@8.3.2: {}
 
   validate-npm-package-license@3.0.4:
     dependencies:
